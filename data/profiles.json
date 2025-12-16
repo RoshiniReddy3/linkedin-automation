@@ -1,0 +1,14 @@
+[
+  {
+    "name": "John Doe",
+    "role": "Software Engineer",
+    "company": "Google",
+    "skills": ["Python", "AI", "Backend"]
+  },
+  {
+    "name": "Anita Sharma",
+    "role": "Data Analyst",
+    "company": "Amazon",
+    "skills": ["SQL", "Tableau", "Python"]
+  }
+]
